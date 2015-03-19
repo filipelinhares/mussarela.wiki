@@ -1,0 +1,13 @@
+- [[Home|Home]]
+- Installation
+	- Bower
+	- Sashe
+	- Gem
+	- Vanilla
+- Documentation
+	- [[Addons|Addons]]
+	- [[Mixins|Mixins]]
+	- [[Media|Media]]
+	- [[Functions|Functions]]
+	- [[Settings|Settings]]
+
