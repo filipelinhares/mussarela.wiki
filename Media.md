@@ -9,21 +9,24 @@
 If you look in `mussarela/settings`, you'll find your two files with options:
 
 **Breakpoint**
-```sass
 You can add some options of breakpoint to use with your media mixin.
+```sass
 $breakpoints: (
   'phone': 320px,
   'tablet': 768px,
   'desktop': 1024px
 ) !default;
 ```
+
 **Iterval-units**
 Define your units to use with values in your media mixin.
+```sass
 $unit-intervals: (
   'px': 1,
   'em': 0.01,
   'rem': 0.1
 ) !default;
+```
 
 ## Usage
 To use you can set your variables from breakpoint or units.
