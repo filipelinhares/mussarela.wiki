@@ -7,108 +7,60 @@
 ```
 ## Functions
 
-#### Border radius
-Provide an easy way to set border radius to some directions.
+#### Pixels to ems
+Convert pixels to ems.
+You can avoid `px` declaration if you want.
+The base font is 16px, you can change with $base-font variable or in [[settings|Settings]]
 
 **Params**
-> border-radius($radius);
+> em($size);
 
 ```sass
 .element {
-  @include border-top-radius(50px);
-  @include border-bottom-radius(50px);
-  @include border-left-radius(50px);
-  @include border-right-radius(50px);
+  font-size: em(20px); // or em(20);
 }
 ```
 
-#### Clearfix
-Include clearfix.
-
-```sass
-.element {
-  @include clearfix;
-}
-```
-
-#### Coverer
-Force an element to fill the screen or parent element.
-
-```sass
-.element {
-  @include coverer;
-}
-```
-
-#### Horizontal center
-Center an element horizontaly.
-
-```sass
-.element {
-  @include h-center;
-}
-```
-
-#### Media
-This mixins is a little bit big, so we've a page for him.
-
-#### Placeholder
-Set the color of an element's placeholder text.
-
-```sass
-.element {
-  @include placeholder {
-    // your styles here
-  }
-}
-```
-#### Position
+#### Pixels to rems
+Is like pixel to ems, but to rems.
 
 **Params**
-> position($position, $cordinates);
+> rem($size);
 
 ```sass
 .element {
-  @include position(absolute, 10px 10px);
+  font-size: rem(20px); // or rem(20);
 }
 ```
 
-#### Selection
-
-```sass
-@include selection {
-  // your styles here
-}
-```
-#### Triangle
-Provide an easy way to do CSS triangle.
+#### Shade & Tint
+Mix any colors with black or white.
 
 **Params**
-> triangle($direction, $color, $size)
+> tint($color, $percentage);
+> shade($color, $percentage);
 
 ```sass
 .element {
-  @include triangle(top, red, 10px);
+  background: tint(#ff0, 20%);
+  color: shade(#ff0, 20%);
 }
 ```
 
-**Params**
-> truncate ($width);
-
-#### Truncate
-This mixin will truncate text, adding an ellipsis to represent overflow.
+#### Text inputs
+Define a variable with all inputs text-based.
 
 ```sass
-.element {
-  @include truncate(200px);
-}
+#{$all-text-input} { }
+#{$all-text-input-hover} { }
+#{$all-text-input-focus} { }
+#{$all-text-input-active} { }
 ```
-
-#### Vertical center
-Align an element verticaly
+#### Timing functions
+Is based on [Bourbon timing function](http://bourbon.io/docs/#timing-functions)
 
 ```sass
 .element {
-  @include v-center;
+  transition: all 1s $ease-in-quad;
 }
 ```
