@@ -3,7 +3,7 @@
 
 ## Usage
 ```sass
-@import "mussarela/addons";
+@import "mussarela/mussarela/addons";
 ```
 ## Functions
 

@@ -3,7 +3,7 @@
 
 ## Install
 ```sass
-@import "mussarela/mixins/media";
+@import "mussarela/mussarela/mixins/media";
 ```
 ## Settings
 If you look in `mussarela/settings`, you'll find your two files with options:
