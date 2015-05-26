@@ -7,7 +7,6 @@
 - Documentation
 	- [[Addons|Addons]]
 	- [[Mixins|Mixins]]
-	- [[Media|Media]]
 	- [[Functions|Functions]]
 	- [[Settings|Settings]]
 
