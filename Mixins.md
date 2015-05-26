@@ -52,16 +52,6 @@ Center an element horizontaly.
 #### Media
 This mixins is a little bit big, so we've a page for him.
 
-#### Placeholder
-Set the color of an element's placeholder text.
-
-```sass
-.element {
-  @include placeholder {
-    // your styles here
-  }
-}
-```
 #### Position
 
 **Params**
@@ -73,13 +63,6 @@ Set the color of an element's placeholder text.
 }
 ```
 
-#### Selection
-
-```sass
-@include selection {
-  // your styles here
-}
-```
 #### Triangle
 Provide an easy way to do CSS triangle.
 
